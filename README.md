@@ -75,6 +75,20 @@ search terms. Evaluation uses the 60 scenarios in `test_cases.csv`; the
 image column, and Jev is currently text-only. The Jev questions are maintained
 separately in `jev/jev_questions.json`.
 
+## Fine-tuning dataset (text only)
+
+`data/finetune/` holds the pipeline for building a supervised fine-tuning set:
+
+- `LOOP_PROMPT.md`: the iteration prompt. Run it once per iteration (for
+  example with `/loop` in Claude Code). It defines the 18-label set, the fact
+  sheet the accountant reviews first, diversity quotas, and the stop condition.
+- `seed_examples.jsonl`: 10 of the 60 human scenarios, used as the voice and
+  labeling reference. `holdout_test.csv`: the other 50, reserved for evaluation
+  and never shown to the generator.
+- `validate.py`: checks each batch (schema, labels, forbidden claims, hedging,
+  near-duplicates against train and holdout), tracks coverage, and exports chat
+  format plus an accountant review sample once the stop condition holds.
+
 ## Latest Results
 
 The local BM25/MiniLM comparison scored **52/60 cases; 8 remain unscored**.
