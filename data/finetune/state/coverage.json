@@ -1,0 +1,288 @@
+{
+  "total": 1405,
+  "target_total": 3000,
+  "labels": {
+    "Schedule C (Form 1040)": {
+      "count": 192,
+      "quota": 330,
+      "remaining": 138
+    },
+    "Form W-2": {
+      "count": 103,
+      "quota": 330,
+      "remaining": 227
+    },
+    "Form 1098-T": {
+      "count": 87,
+      "quota": 230,
+      "remaining": 143
+    },
+    "Form 1099-INT": {
+      "count": 62,
+      "quota": 200,
+      "remaining": 138
+    },
+    "Form 8949 and Schedule D (Form 1040)": {
+      "count": 82,
+      "quota": 230,
+      "remaining": 148
+    },
+    "Form 8863": {
+      "count": 104,
+      "quota": 230,
+      "remaining": 126
+    },
+    "Schedule 1 (Form 1040)": {
+      "count": 97,
+      "quota": 330,
+      "remaining": 233
+    },
+    "No form required if sold at a loss": {
+      "count": 75,
+      "quota": 130,
+      "remaining": 55
+    },
+    "Form 8233": {
+      "count": 115,
+      "quota": 110,
+      "remaining": 0
+    },
+    "Schedule A (Form 1040)": {
+      "count": 68,
+      "quota": 130,
+      "remaining": 62
+    },
+    "No federal employee expense deduction generally": {
+      "count": 61,
+      "quota": 110,
+      "remaining": 49
+    },
+    "No form required for loan proceeds": {
+      "count": 113,
+      "quota": 110,
+      "remaining": 0
+    },
+    "No form required solely for purchase": {
+      "count": 58,
+      "quota": 110,
+      "remaining": 52
+    },
+    "Schedule C (Form 1040) if sole proprietor": {
+      "count": 44,
+      "quota": 90,
+      "remaining": 46
+    },
+    "Form 4562 and Schedule C (Form 1040) if self-employed": {
+      "count": 46,
+      "quota": 90,
+      "remaining": 44
+    },
+    "Form 8949 and Schedule D (Form 1040) if sold at a gain": {
+      "count": 29,
+      "quota": 90,
+      "remaining": 61
+    },
+    "Form 8863 if eligible": {
+      "count": 32,
+      "quota": 90,
+      "remaining": 58
+    },
+    "No federal income tax reporting event": {
+      "count": 37,
+      "quota": 60,
+      "remaining": 23
+    }
+  },
+  "style": {
+    "plain": 212,
+    "casual": 184,
+    "question": 272,
+    "amount_given": 235,
+    "typos": 161,
+    "long": 90,
+    "multi_event": 164,
+    "terse": 87
+  },
+  "persona_status": {
+    "grad": 308,
+    "undergrad": 679,
+    "recent_grad": 120,
+    "community_college": 155,
+    "part_time": 143
+  },
+  "persona_international": {
+    "nonresident": 183,
+    "False": 1137,
+    "resident_alien": 85
+  },
+  "persona_dependent": {
+    "no": 884,
+    "yes": 376,
+    "unknown": 145
+  },
+  "confusable_with_nonnull_pct": 93.0,
+  "top_words": [
+    [
+      "year",
+      390
+    ],
+    [
+      "paid",
+      370
+    ],
+    [
+      "student",
+      293
+    ],
+    [
+      "does",
+      252
+    ],
+    [
+      "form",
+      214
+    ],
+    [
+      "claim",
+      185
+    ],
+    [
+      "school",
+      184
+    ],
+    [
+      "sold",
+      184
+    ],
+    [
+      "about",
+      171
+    ],
+    [
+      "they",
+      171
+    ],
+    [
+      "what",
+      163
+    ],
+    [
+      "parent",
+      162
+    ],
+    [
+      "through",
+      157
+    ],
+    [
+      "time",
+      154
+    ],
+    [
+      "credit",
+      148
+    ],
+    [
+      "bought",
+      146
+    ],
+    [
+      "work",
+      143
+    ],
+    [
+      "loan",
+      143
+    ],
+    [
+      "campu",
+      140
+    ],
+    [
+      "tuition",
+      139
+    ],
+    [
+      "like",
+      135
+    ],
+    [
+      "money",
+      130
+    ],
+    [
+      "university",
+      125
+    ],
+    [
+      "part",
+      118
+    ],
+    [
+      "anyth",
+      118
+    ],
+    [
+      "which",
+      115
+    ],
+    [
+      "return",
+      115
+    ],
+    [
+      "incom",
+      114
+    ],
+    [
+      "still",
+      111
+    ],
+    [
+      "treaty",
+      106
+    ]
+  ],
+  "top_word_pct": [
+    [
+      "year",
+      27.8
+    ],
+    [
+      "paid",
+      26.3
+    ],
+    [
+      "student",
+      20.9
+    ],
+    [
+      "does",
+      17.9
+    ],
+    [
+      "form",
+      15.2
+    ],
+    [
+      "claim",
+      13.2
+    ],
+    [
+      "school",
+      13.1
+    ],
+    [
+      "sold",
+      13.1
+    ],
+    [
+      "about",
+      12.2
+    ],
+    [
+      "they",
+      12.2
+    ]
+  ]
+}

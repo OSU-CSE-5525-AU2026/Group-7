@@ -40,6 +40,19 @@ Three priorities, in order:
 | `jev/jev_questions.json` | read | Written criteria for all 17 form labels. Authoritative label definitions. |
 | `data/finetune/seed_examples.jsonl` | read | 10 human examples. Voice and labeling reference. |
 | `data/finetune/holdout_test.csv` | **never read** | The 50 test scenarios. The validator checks against it for you. Do not open, cat, grep, or print it. |
+| `test_cases.csv` (repo root) | **never read** | Contains all 60 human scenarios, including the 50 held out. Never open it, and never run `python taxaid.py evaluate` or `python -m jev evaluate`, which print it. |
+
+### 2.1 Parallel runs
+
+Several generator agents may run this prompt at the same time. The validator
+takes a file lock, so concurrent batches are safe. Each agent is given:
+
+- an **ID block** (for example `gen-300001` upward). Use only your block.
+- **quota labels** it is responsible for. Records for other labels are allowed
+  when a confusable pair calls for them, and they count toward the global quota.
+- the §6 cross-cutting minimums apply **within each agent's own output**, so
+  every agent keeps its own style, persona, and vocabulary mix, not just the
+  global set.
 | `data/finetune/train.jsonl` | append | Accepted records. Never edit existing lines. |
 | `data/finetune/rejected.jsonl` | append | Records that failed verification, with the reason. |
 | `data/finetune/state/coverage.json` | read / write | Per-label, per-persona, per-style counts. Written by the validator. |

@@ -349,6 +349,19 @@ def cmd_batch(path):
     batch = read_jsonl(Path(path))
     if not batch:
         sys.exit("batch is empty")
+    STATE.mkdir(parents=True, exist_ok=True)
+    # Serialize concurrent generator agents: the read-check-append sequence
+    # must see every record already accepted by another agent.
+    import fcntl
+    with (STATE / ".lock").open("w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        try:
+            _cmd_batch_locked(batch)
+        finally:
+            fcntl.flock(lock, fcntl.LOCK_UN)
+
+
+def _cmd_batch_locked(batch):
     allowed = catalog_ids()
     existing = read_jsonl(TRAIN)
     seeds = read_jsonl(SEEDS)
