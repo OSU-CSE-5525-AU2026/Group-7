@@ -188,3 +188,119 @@ rule to §5 so the next regeneration pass can state it.
 16. Bank bonus on a business checking account: Schedule C or 1099-INT.
 17. Household employee vs. contractor for in-home care; dealer-style car
     flipping as inventory vs. capital assets.
+
+## From the Form 1098-T / 8863-if-eligible agent (A4)
+
+1. Form 1098-T box meanings (Box 1 payments received; Box 4 prior-year
+   adjustments; Box 5 scholarships/grants; Box 6 prior-year scholarship
+   adjustments; Box 7 next-year academic period; Box 8 half-time; Box 9
+   graduate; Box 10 insurer reimbursements).
+2. When a school is not required to furnish a 1098-T, and the rule that a
+   taxpayer generally must have received one to claim a credit, with exceptions.
+3. Definition of "eligible educational institution" (federal student aid
+   participation; vocational, seminary, conservatory, nursing, foreign schools).
+4. Employer educational assistance: tax-free assistance reduces credit
+   expenses; taxable reimbursement in wages does not.
+5. Veterans' education benefits as tax-free assistance reducing credit expenses.
+6. Qualified tuition reductions (Section 117(d)) for employees' children and
+   for graduate TAs/RAs; how 1098-T reports waivers.
+7. Prepaid-expense timing (paid this year for a term starting Jan–Mar next year).
+8. Loan-funded, third-party, and dependent-paid expenses: who is treated as
+   having paid (duplicate of A5 items 1–2; consistent treatment confirmed).
+9. LLC course-materials rule vs. AOTC; LLC per-return cap vs. AOTC per-student;
+   four-tax-year AOTC limit.
+10. Refundable AOTC under-24 support rule; students who could be claimed but
+    are not.
+11. Mandatory fees that are still not qualified (health, insurance, wellness,
+    late, transcript, graduation, orientation, withdrawal, payment-plan fees).
+12. Nonresident items: Form 8843 required even with no income; election for a
+    nonresident married to a citizen to file jointly; foreign-government
+    scholarships; India treaty standard deduction.
+13. Whether the education credit and the student loan interest deduction may
+    both be claimed in one year (said generally yes, hedged).
+14. Estimated tax for fellowship stipends with no withholding; record retention;
+    amending for a missed credit; Form 8863 school EIN requirement.
+15. Credit-card cashback on tuition as a rebate; RA housing credit as wages vs.
+    scholarship; REU and training-grant stipends as fellowships.
+
+## From the Form 1099-INT / purchase agent (A7)
+
+1. **Correction candidate.** Schedule B is required when taxable interest
+   exceeds $1,500 OR ordinary dividends exceed $1,500, tested separately.
+   Early A7 records say "interest and ordinary dividends exceed $1,500", which
+   can read as a combined test. See the orchestrator's correction pass note in
+   iteration_log.md.
+2. Credit union "dividends" on share accounts reported as interest on 1099-INT.
+3. Referral, survey, loyalty, and loan-payoff bonuses and small gift cards from
+   financial institutions (§5 covers only account-opening bonuses).
+4. Treasury bill/note interest; I-bond and savings-bond interest deferral.
+5. Nominee and joint-account interest; custodial accounts.
+6. Kiddie tax and the parental election (Form 8814) for a child's interest.
+7. Nonresident bank interest arriving as a bonus or brokerage sweep; W-8BEN
+   as bank documentation; OPT as continued F-1 status.
+8. Brokerage sweep: bank deposit (1099-INT) vs. money market fund (1099-DIV,
+   not an allowed slug).
+9. Mortgage interest on Form 1098 as a Schedule A item (omitted from §5
+   although "1098" is an allowed slug).
+10. Crypto swaps and spending crypto as dispositions; the Form 1040 digital
+    asset question.
+11. Interest paid by the IRS on a late refund, by a utility on a deposit, or
+    by a relative on a private loan.
+12. CD interest timing; backup withholding on 1099-INT; corrected statements;
+    start-up costs; personal bank fees; inheritance not income.
+13. Deliberately avoided: EV credits, car-loan interest deduction, municipal
+    bond interest, HSA/IRA/Roth, Form 8300, rental income.
+
+## From the Schedule 1 agent (A3)
+
+1. Jury duty pay: not in §5. Stated as taxable other income on Schedule 1 with
+   an adjustment for pay surrendered to an employer; all flagged. Say whether
+   court mileage/parking reimbursement is excluded.
+2. Unemployment compensation: Form 1099-G (not an allowed slug), federal
+   withholding credited on the return, partial benefits.
+3. Non-cash prizes (gift cards, tickets, laptops) reportable at fair market
+   value; all flagged.
+4. "Scholarship prize" with no education-use requirement: avoided.
+5. Nonresidents: where taxable scholarship or research pay goes on 1040-NR;
+   Form 1042-S; flat withholding on nonqualified scholarships. Flagged.
+6. Source rules for fellowships paid by a foreign agency: avoided.
+7. Qualified student loan definition: eligible-student/half-time requirement,
+   private lenders, refinanced or consolidated loans, cosigner rule, interest
+   paid by a parent on the student's behalf, employer repayment assistance,
+   loans in default.
+8. Fellowship service-condition exception; tuition waivers.
+9. Expense reimbursements (conference flight, registration, jury mileage)
+   extended by analogy from "refunds of own money"; three records flagged.
+10. Estimated tax for unwithheld fellowship income (1040-ES has no rule).
+11. Emergency/hardship grants from a college: avoided.
+12. Dependent filing threshold: never stated.
+13. Year-of-receipt timing for prepaid-card payments issued after year end.
+14. U.S.–China treaty coverage of scholarship income (§5 covers wages only).
+15. Student-made item sold near cost: hobby income vs. personal-use sale.
+
+## From the Form W-2 agent (A2)
+
+1. Tips: taxable; tips reported to the employer are in W-2 wages; unreported
+   tips; whether the 2025 "no tax on tips" deduction changes the model's answer.
+2. Employer-provided lodging and meals (RA room, camp housing, on-shift meals)
+   and the convenience-of-employer exclusion.
+3. Fringe benefits generally (memberships, passes, discounts, gift cards,
+   transit, standby flights, equipment, de minimis items).
+4. Bonuses, signing/referral/retention bonuses, severance, vacation payouts,
+   commissions, manufacturer spiffs, employer awards through payroll.
+5. Accountable vs. nonaccountable reimbursement plans (mileage logs, per diems,
+   flat allowances).
+6. Employer-paid training and uniforms; uniform fees deducted from pay.
+7. Qualified tuition reductions for graduate assistants and whether they show
+   on the W-2.
+8. Student FICA exception when an F-1 student becomes a resident alien; FICA
+   refund when wrongly withheld; China treaty after residency switch; claiming
+   treaty benefits on 1040-NR with no 8233 filed; annual 8233 renewal.
+9. Reservist travel-expense conditions for Form 2106 (100-mile rule).
+10. W-2 mechanics: W-2c, missing W-2 and Form 4852 (not an allowed slug), box
+    12/14 meanings, box 1 vs. gross pay, furnishing deadline, payroll-agent
+    names, employer issuing a 1099 despite withholding.
+11. Dependent's wages go on the dependent's own return; thresholds not stated.
+12. Unemployment and Form 1099-G; research pay to nonresidents; honoraria
+    (Schedule 1 vs. Schedule C); ITIN vs. SSN; India treaty standard deduction.
+13. Military drill pay as W-2 wages (inferred; records medium confidence).

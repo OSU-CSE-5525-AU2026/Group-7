@@ -1,29 +1,29 @@
 {
-  "total": 2840,
+  "total": 3138,
   "target_total": 3000,
   "labels": {
     "Schedule C (Form 1040)": {
-      "count": 344,
+      "count": 350,
       "quota": 330,
       "remaining": 0
     },
     "Form W-2": {
-      "count": 216,
+      "count": 336,
       "quota": 330,
-      "remaining": 114
+      "remaining": 0
     },
     "Form 1098-T": {
-      "count": 215,
+      "count": 233,
       "quota": 230,
-      "remaining": 15
+      "remaining": 0
     },
     "Form 1099-INT": {
-      "count": 156,
+      "count": 214,
       "quota": 200,
-      "remaining": 44
+      "remaining": 0
     },
     "Form 8949 and Schedule D (Form 1040)": {
-      "count": 231,
+      "count": 232,
       "quota": 230,
       "remaining": 0
     },
@@ -33,17 +33,17 @@
       "remaining": 0
     },
     "Schedule 1 (Form 1040)": {
-      "count": 278,
+      "count": 350,
       "quota": 330,
-      "remaining": 52
+      "remaining": 0
     },
     "No form required if sold at a loss": {
-      "count": 140,
+      "count": 141,
       "quota": 130,
       "remaining": 0
     },
     "Form 8233": {
-      "count": 119,
+      "count": 123,
       "quota": 110,
       "remaining": 0
     },
@@ -53,19 +53,19 @@
       "remaining": 0
     },
     "No federal employee expense deduction generally": {
-      "count": 117,
+      "count": 119,
       "quota": 110,
       "remaining": 0
     },
     "No form required for loan proceeds": {
-      "count": 118,
+      "count": 121,
       "quota": 110,
       "remaining": 0
     },
     "No form required solely for purchase": {
-      "count": 106,
+      "count": 117,
       "quota": 110,
-      "remaining": 4
+      "remaining": 0
     },
     "Schedule C (Form 1040) if sole proprietor": {
       "count": 90,
@@ -88,201 +88,201 @@
       "remaining": 0
     },
     "No federal income tax reporting event": {
-      "count": 70,
+      "count": 72,
       "quota": 60,
       "remaining": 0
     }
   },
   "style": {
-    "plain": 419,
-    "casual": 371,
-    "question": 537,
-    "amount_given": 470,
-    "typos": 342,
-    "long": 193,
-    "multi_event": 332,
-    "terse": 176
+    "plain": 463,
+    "casual": 415,
+    "question": 590,
+    "amount_given": 518,
+    "typos": 384,
+    "long": 211,
+    "multi_event": 363,
+    "terse": 194
   },
   "persona_status": {
-    "grad": 640,
-    "undergrad": 1319,
-    "recent_grad": 251,
-    "community_college": 326,
-    "part_time": 304
+    "grad": 716,
+    "undergrad": 1448,
+    "recent_grad": 275,
+    "community_college": 363,
+    "part_time": 336
   },
   "persona_international": {
-    "nonresident": 259,
-    "False": 2391,
-    "resident_alien": 190
+    "nonresident": 277,
+    "False": 2650,
+    "resident_alien": 211
   },
   "persona_dependent": {
-    "no": 1895,
-    "yes": 738,
-    "unknown": 207
+    "no": 2097,
+    "yes": 822,
+    "unknown": 219
   },
-  "confusable_with_nonnull_pct": 91.3,
+  "confusable_with_nonnull_pct": 90.1,
   "top_words": [
     [
       "shar",
-      193
+      201
     ],
     [
       "count",
-      170
-    ],
-    [
-      "after",
-      169
-    ],
-    [
-      "statement",
-      169
+      187
     ],
     [
       "show",
-      168
+      182
+    ],
+    [
+      "after",
+      178
+    ],
+    [
+      "statement",
+      176
     ],
     [
       "same",
-      158
+      173
     ],
     [
       "pays",
-      149
-    ],
-    [
-      "says",
-      142
-    ],
-    [
-      "company",
-      140
-    ],
-    [
-      "resident",
-      135
-    ],
-    [
-      "cover",
-      135
-    ],
-    [
-      "small",
-      131
-    ],
-    [
-      "payroll",
-      130
+      164
     ],
     [
       "1099",
-      130
+      159
     ],
     [
-      "community",
-      127
+      "says",
+      153
     ],
     [
-      "sent",
-      126
+      "small",
+      147
     ],
     [
-      "used",
-      123
+      "cover",
+      147
+    ],
+    [
+      "resident",
+      145
     ],
     [
       "1098",
-      123
+      144
+    ],
+    [
+      "company",
+      143
+    ],
+    [
+      "community",
+      139
+    ],
+    [
+      "sent",
+      138
     ],
     [
       "plus",
-      121
-    ],
-    [
-      "requir",
-      120
-    ],
-    [
-      "over",
-      119
+      138
     ],
     [
       "card",
-      115
+      137
     ],
     [
-      "bill",
-      115
+      "payroll",
+      136
     ],
     [
-      "start",
-      112
+      "used",
+      132
     ],
     [
-      "both",
-      112
+      "over",
+      130
     ],
     [
-      "said",
-      109
+      "requir",
+      129
     ],
     [
       "right",
-      107
+      125
     ],
     [
-      "master'",
-      107
+      "start",
+      120
+    ],
+    [
+      "both",
+      120
     ],
     [
       "schedul",
-      106
+      119
     ],
     [
-      "plan",
-      104
+      "bill",
+      119
+    ],
+    [
+      "master'",
+      118
+    ],
+    [
+      "said",
+      117
+    ],
+    [
+      "offic",
+      116
     ]
   ],
   "top_word_pct": [
     [
       "shar",
-      6.8
+      6.4
     ],
     [
       "count",
       6.0
     ],
     [
+      "show",
+      5.8
+    ],
+    [
       "after",
-      6.0
+      5.7
     ],
     [
       "statement",
-      6.0
-    ],
-    [
-      "show",
-      5.9
+      5.6
     ],
     [
       "same",
-      5.6
+      5.5
     ],
     [
       "pays",
       5.2
     ],
     [
-      "says",
-      5.0
+      "1099",
+      5.1
     ],
     [
-      "company",
+      "says",
       4.9
     ],
     [
-      "resident",
-      4.8
+      "small",
+      4.7
     ]
   ]
 }
