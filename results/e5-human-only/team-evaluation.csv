@@ -1,0 +1,61 @@
+﻿source_row,split,scored,scenario,goal,top3,hit_rate,precision,recall,f1
+1,seed,True,I make money creating digital art for people online.,Schedule C (Form 1040),schedule-c | schedule-1 | w2,1.0,0.3333333333333333,1.0,0.5
+2,held-out,True,I worked full-time over the summer before coming back to school.,Form W-2,w2 | schedule-c | 8863,1.0,0.3333333333333333,1.0,0.5
+3,held-out,True,I received money from my university that helped cover my tuition.,Form 1098-T,1098-t | 8863 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+4,held-out,True,I earned some extra money from savings I kept in the bank.,Form 1099-INT,1099-int | schedule-1 | 8949,1.0,0.3333333333333333,1.0,0.5
+5,held-out,True,I sold some investments this year.,Form 8949 and Schedule D (Form 1040),8949 | schedule-d | 1099-b,1.0,0.6666666666666666,1.0,0.8
+6,held-out,True,I make extra money delivering food on weekends.,Schedule C (Form 1040),w2 | schedule-1 | schedule-c,1.0,0.3333333333333333,1.0,0.5
+7,held-out,True,I get paid to help other students with math.,Schedule C (Form 1040),schedule-1 | 8863 | w2,0.0,0.0,0.0,0.0
+8,held-out,True,I paid my university for classes this year.,Form 8863,8863 | 1098-t | schedule-1,1.0,0.3333333333333333,1.0,0.5
+9,held-out,True,I borrowed money to help pay for school and made payments on it this year.,Schedule 1 (Form 1040),1098-e | 1098-t | schedule-1,1.0,0.3333333333333333,1.0,0.5
+10,held-out,True,I sell things that I make in my dorm room.,Schedule C (Form 1040),w2 | schedule-c | 8863,1.0,0.3333333333333333,1.0,0.5
+11,seed,True,I had a paid internship during the school year.,Form W-2,w2 | 8863 | 1098-t,1.0,0.3333333333333333,1.0,0.5
+12,seed,True,I won a cash prize at a raffle on campus.,Schedule 1 (Form 1040),schedule-1 | w2 | 8863,1.0,0.3333333333333333,1.0,0.5
+13,held-out,True,I got paid for participating in five visits of a research study at my university.,Schedule 1 (Form 1040),8863 | schedule-1 | 1098-t,1.0,0.3333333333333333,1.0,0.5
+14,held-out,True,I earned money driving people around in my free time.,Schedule C (Form 1040),schedule-c | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+15,held-out,True,I received a scholarship that also helped pay for housing and meals.,Schedule 1 (Form 1040),schedule-1 | 1098-t | w2,1.0,0.3333333333333333,1.0,0.5
+16,held-out,True,I worked a temporary shift at the coffee shop over spring break.,Form W-2,w2 | schedule-c | schedule-1,1.0,0.3333333333333333,1.0,0.5
+17,held-out,True,I earned money making videos and posting them online.,Schedule C (Form 1040),schedule-c | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+18,held-out,True,I sold some of my old clothes online and received a summary from the app.,Form 8949 and Schedule D (Form 1040),1099-b | 8949 | schedule-d,1.0,0.6666666666666666,1.0,0.8
+19,held-out,True,I did freelance photography for graduation and campus events.,Schedule C (Form 1040),schedule-c | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+20,held-out,True,I earned money working an on-campus job through work-study.,Form W-2,w2 | schedule-1 | 8863,1.0,0.3333333333333333,1.0,0.5
+21,held-out,True,I worked part-time as a TA and university generated this annual earnings statement.,Form W-2,w2 | 1098-t | 8863,1.0,0.3333333333333333,1.0,0.5
+22,held-out,True,I earned some interest from my bank account.,Form 1099-INT,1099-int | schedule-1 | 1098-e,1.0,0.3333333333333333,1.0,0.5
+23,seed,False,"I sold my old monitor to someone else on facebook market, receiving the money via Zelle.",No form required if sold at a loss,1099-b | 8949 | schedule-c,,,,
+24,seed,True,I sold some stocks on my online account and received a summary of my capital gains.,Form 8949 and Schedule D (Form 1040),8949 | schedule-d | 1099-b,1.0,0.6666666666666666,1.0,0.8
+25,held-out,True,I received a cash bonus from a retail bank for opening a new checking account.,Form 1099-INT,1099-int | 1099-b | schedule-1,1.0,0.3333333333333333,1.0,0.5
+26,seed,True,I received my annual statement from the university showing my total tuition paid and the financial aid scholarships I got this year.,Form 1098-T,1098-t | 8863 | 1098-e,1.0,0.3333333333333333,1.0,0.5
+27,seed,True,"I'm a student from China working on campus. I want to apply the tax treaty to exempt the first $5,000 of my W-2 wages from federal tax.",Form 8233,8233 | schedule-1 | w2,1.0,0.3333333333333333,1.0,0.5
+28,seed,True,I paid for the mandatory university student health insurance premium and want to claim it as an itemized medical deduction on my tax return.,Schedule A (Form 1040),schedule-a | 1098-t | schedule-1,1.0,0.3333333333333333,1.0,0.5
+29,held-out,False,I bought a professional USB microphone out of pocket to conduct online office hours and help with my teaching assistant duties.,No federal employee expense deduction generally,schedule-c | 8863 | w2,,,,
+30,held-out,True,I bought required textbooks and course materials for my classes this semester.,Form 8863,8863 | 8949 | 1098-t,1.0,0.3333333333333333,1.0,0.5
+31,held-out,True,I'm a freelance photographer and bought a new lens for client shoots.,Schedule C (Form 1040),schedule-c | schedule-1 | 8233,1.0,0.3333333333333333,1.0,0.5
+32,held-out,True,I deliver for DoorDash on weekends using my own car.,Schedule C (Form 1040),schedule-c | w2 | schedule-se,1.0,0.3333333333333333,1.0,0.5
+33,held-out,True,I sell handmade jewelry on Etsy and bought a soldering kit.,Schedule C (Form 1040),schedule-c | 1099-b | 8949,1.0,0.3333333333333333,1.0,0.5
+34,held-out,True,I work part-time as a campus barista.,Form W-2,w2 | 8863 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+35,held-out,True,I'm a paid teaching assistant for an intro chem lab.,Form W-2,8863 | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+36,seed,True,I paid my fall semester tuition at a state university.,Form 8863,8863 | 1098-t | w2,1.0,0.3333333333333333,1.0,0.5
+37,held-out,True,I got a scholarship that covers my tuition and my dorm room.,Schedule 1 (Form 1040),1098-t | 8863 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+38,held-out,True,I made payments on my federal student loans this year.,Schedule 1 (Form 1040),schedule-1 | 1098-t | 8863,1.0,0.3333333333333333,1.0,0.5
+39,seed,True,I keep my summer job savings in a high-yield savings account.,Form 1099-INT,1099-int | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+40,held-out,True,I bought and sold a few stocks on Robinhood this year.,Form 8949 and Schedule D (Form 1040),1099-b | 8949 | schedule-d,1.0,0.6666666666666666,1.0,0.8
+41,held-out,False,"I am an undergraduate student taking out a private loan to pay for tuition, rent, and food",No form required for loan proceeds,1098-t | 8863 | 1098-e,,,,
+42,held-out,True,I was just awarded a $5000 per year scholarship from my university!,Form 1098-T,1098-t | schedule-1 | 8863,1.0,0.3333333333333333,1.0,0.5
+43,held-out,True,"I am a student employee, and I just got my W2 form for the year.",Form W-2,w2 | schedule-1 | 1040,1.0,0.3333333333333333,1.0,0.5
+44,held-out,True,I started my own photography business and had my first client.,Schedule C (Form 1040),schedule-c | 8233 | w2,1.0,0.3333333333333333,1.0,0.5
+45,held-out,True,I did an internship this summer between classes as an operations intern.,Form W-2,w2 | schedule-c | schedule-1,1.0,0.3333333333333333,1.0,0.5
+46,held-out,True,I'm a teaching assistant and got my pay for this cycle.,Form W-2,w2 | schedule-1 | 8863,1.0,0.3333333333333333,1.0,0.5
+47,held-out,True,I earned interest in my savings account,Form 1099-INT,1099-int | schedule-1 | 1098-e,1.0,0.3333333333333333,1.0,0.5
+48,held-out,True,I finished paying for school this year,Form 8863,1098-t | 8863 | w2,1.0,0.3333333333333333,1.0,0.5
+49,held-out,True,I delivered food for a food delivery app in my free time,Schedule C (Form 1040),w2 | schedule-c | schedule-1,1.0,0.3333333333333333,1.0,0.5
+50,held-out,True,I took part in a medical study and got paid for it,Schedule 1 (Form 1040),w2 | schedule-1 | schedule-a,1.0,0.3333333333333333,1.0,0.5
+51,held-out,True,I worked at a cafe on my college campus this semester.,Form W-2,w2 | 8863 | schedule-c,1.0,0.3333333333333333,1.0,0.5
+52,held-out,False,"I bought a new house in Columbus, OH last month.",No form required solely for purchase,8949 | w2 | 1099-b,,,,
+53,held-out,False,I'm the owner of a restaurant that made $___ last year.,Schedule C (Form 1040) if sole proprietor,w2 | schedule-c | 1099-b,,,,
+54,held-out,False,I'm in charge of a roofing company and recently bought a new truck for my job.,Form 4562 and Schedule C (Form 1040) if self-employed,schedule-c | 8949 | w2,,,,
+55,held-out,False,I sold my old car to a friend last month.,Form 8949 and Schedule D (Form 1040) if sold at a gain,8949 | schedule-d | schedule-c,,,,
+56,held-out,False,"This semester, my college expenses included tuition, a dorm room, and a dining plan.",Form 8863 if eligible,1098-t | 8863 | schedule-1,,,,
+57,held-out,True,I make money creating music and posting it on YouTube and Spotify.,Schedule C (Form 1040),schedule-c | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5
+58,held-out,True,I did a software engineering internship at a large company this summer.,Form W-2,w2 | schedule-c | 8863,1.0,0.3333333333333333,1.0,0.5
+59,held-out,True,I sold $____ worth of stocks on the NYSE in the past month.,Form 8949 and Schedule D (Form 1040),8949 | 1099-b | schedule-d,1.0,0.6666666666666666,1.0,0.8
+60,held-out,True,I work as an Uber driver in my spare time.,Schedule C (Form 1040),schedule-c | w2 | schedule-1,1.0,0.3333333333333333,1.0,0.5

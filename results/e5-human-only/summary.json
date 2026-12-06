@@ -1,0 +1,31 @@
+{
+  "experiment": "human-only",
+  "epochs": 3,
+  "selected_epoch": 2,
+  "validation": 219,
+  "validation_hits": [
+    109,
+    113,
+    112
+  ],
+  "selection_metric": "Hit@1; earliest epoch wins ties",
+  "human_train_rows": [
+    1,
+    11,
+    12,
+    23,
+    24,
+    26,
+    27,
+    28,
+    36,
+    39
+  ],
+  "human_train_scored": 9,
+  "synthetic_train": 0,
+  "total_train": 9,
+  "total": 50,
+  "scored": 43,
+  "hit1": 31,
+  "hit3": 42
+}

@@ -1,0 +1,51 @@
+﻿source_row,scenario,goal,scored,top3,hit1,hit3
+2,I worked full-time over the summer before coming back to school.,Form W-2,True,w2 | schedule-c | 8863,1,1
+3,I received money from my university that helped cover my tuition.,Form 1098-T,True,1098-t | 8863 | schedule-1,1,1
+4,I earned some extra money from savings I kept in the bank.,Form 1099-INT,True,1099-int | schedule-1 | 8949,1,1
+5,I sold some investments this year.,Form 8949 and Schedule D (Form 1040),True,8949 | schedule-d | 1099-b,1,1
+6,I make extra money delivering food on weekends.,Schedule C (Form 1040),True,w2 | schedule-1 | schedule-c,0,1
+7,I get paid to help other students with math.,Schedule C (Form 1040),True,schedule-1 | 8863 | w2,0,0
+8,I paid my university for classes this year.,Form 8863,True,8863 | 1098-t | schedule-1,1,1
+9,I borrowed money to help pay for school and made payments on it this year.,Schedule 1 (Form 1040),True,1098-e | 1098-t | schedule-1,0,1
+10,I sell things that I make in my dorm room.,Schedule C (Form 1040),True,w2 | schedule-c | 8863,0,1
+13,I got paid for participating in five visits of a research study at my university.,Schedule 1 (Form 1040),True,8863 | schedule-1 | 1098-t,0,1
+14,I earned money driving people around in my free time.,Schedule C (Form 1040),True,schedule-c | w2 | schedule-1,1,1
+15,I received a scholarship that also helped pay for housing and meals.,Schedule 1 (Form 1040),True,schedule-1 | 1098-t | w2,1,1
+16,I worked a temporary shift at the coffee shop over spring break.,Form W-2,True,w2 | schedule-c | schedule-1,1,1
+17,I earned money making videos and posting them online.,Schedule C (Form 1040),True,schedule-c | w2 | schedule-1,1,1
+18,I sold some of my old clothes online and received a summary from the app.,Form 8949 and Schedule D (Form 1040),True,1099-b | 8949 | schedule-d,0,1
+19,I did freelance photography for graduation and campus events.,Schedule C (Form 1040),True,schedule-c | w2 | schedule-1,1,1
+20,I earned money working an on-campus job through work-study.,Form W-2,True,w2 | schedule-1 | 8863,1,1
+21,I worked part-time as a TA and university generated this annual earnings statement.,Form W-2,True,w2 | 1098-t | 8863,1,1
+22,I earned some interest from my bank account.,Form 1099-INT,True,1099-int | schedule-1 | 1098-e,1,1
+25,I received a cash bonus from a retail bank for opening a new checking account.,Form 1099-INT,True,1099-int | 1099-b | schedule-1,1,1
+29,I bought a professional USB microphone out of pocket to conduct online office hours and help with my teaching assistant duties.,No federal employee expense deduction generally,False,schedule-c | 8863 | w2,,
+30,I bought required textbooks and course materials for my classes this semester.,Form 8863,True,8863 | 8949 | 1098-t,1,1
+31,I'm a freelance photographer and bought a new lens for client shoots.,Schedule C (Form 1040),True,schedule-c | schedule-1 | 8233,1,1
+32,I deliver for DoorDash on weekends using my own car.,Schedule C (Form 1040),True,schedule-c | w2 | schedule-se,1,1
+33,I sell handmade jewelry on Etsy and bought a soldering kit.,Schedule C (Form 1040),True,schedule-c | 1099-b | 8949,1,1
+34,I work part-time as a campus barista.,Form W-2,True,w2 | 8863 | schedule-1,1,1
+35,I'm a paid teaching assistant for an intro chem lab.,Form W-2,True,8863 | w2 | schedule-1,0,1
+37,I got a scholarship that covers my tuition and my dorm room.,Schedule 1 (Form 1040),True,1098-t | 8863 | schedule-1,0,1
+38,I made payments on my federal student loans this year.,Schedule 1 (Form 1040),True,schedule-1 | 1098-t | 8863,1,1
+40,I bought and sold a few stocks on Robinhood this year.,Form 8949 and Schedule D (Form 1040),True,1099-b | 8949 | schedule-d,0,1
+41,"I am an undergraduate student taking out a private loan to pay for tuition, rent, and food",No form required for loan proceeds,False,1098-t | 8863 | 1098-e,,
+42,I was just awarded a $5000 per year scholarship from my university!,Form 1098-T,True,1098-t | schedule-1 | 8863,1,1
+43,"I am a student employee, and I just got my W2 form for the year.",Form W-2,True,w2 | schedule-1 | 1040,1,1
+44,I started my own photography business and had my first client.,Schedule C (Form 1040),True,schedule-c | 8233 | w2,1,1
+45,I did an internship this summer between classes as an operations intern.,Form W-2,True,w2 | schedule-c | schedule-1,1,1
+46,I'm a teaching assistant and got my pay for this cycle.,Form W-2,True,w2 | schedule-1 | 8863,1,1
+47,I earned interest in my savings account,Form 1099-INT,True,1099-int | schedule-1 | 1098-e,1,1
+48,I finished paying for school this year,Form 8863,True,1098-t | 8863 | w2,0,1
+49,I delivered food for a food delivery app in my free time,Schedule C (Form 1040),True,w2 | schedule-c | schedule-1,0,1
+50,I took part in a medical study and got paid for it,Schedule 1 (Form 1040),True,w2 | schedule-1 | schedule-a,0,1
+51,I worked at a cafe on my college campus this semester.,Form W-2,True,w2 | 8863 | schedule-c,1,1
+52,"I bought a new house in Columbus, OH last month.",No form required solely for purchase,False,8949 | w2 | 1099-b,,
+53,I'm the owner of a restaurant that made $___ last year.,Schedule C (Form 1040) if sole proprietor,False,w2 | schedule-c | 1099-b,,
+54,I'm in charge of a roofing company and recently bought a new truck for my job.,Form 4562 and Schedule C (Form 1040) if self-employed,False,schedule-c | 8949 | w2,,
+55,I sold my old car to a friend last month.,Form 8949 and Schedule D (Form 1040) if sold at a gain,False,8949 | schedule-d | schedule-c,,
+56,"This semester, my college expenses included tuition, a dorm room, and a dining plan.",Form 8863 if eligible,False,1098-t | 8863 | schedule-1,,
+57,I make money creating music and posting it on YouTube and Spotify.,Schedule C (Form 1040),True,schedule-c | w2 | schedule-1,1,1
+58,I did a software engineering internship at a large company this summer.,Form W-2,True,w2 | schedule-c | 8863,1,1
+59,I sold $____ worth of stocks on the NYSE in the past month.,Form 8949 and Schedule D (Form 1040),True,8949 | 1099-b | schedule-d,1,1
+60,I work as an Uber driver in my spare time.,Schedule C (Form 1040),True,schedule-c | w2 | schedule-1,1,1
