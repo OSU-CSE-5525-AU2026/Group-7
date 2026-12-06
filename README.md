@@ -109,8 +109,8 @@ Both E5 models were trained on the same 9 human cases. The augmented model also 
 | BM25 | 0.8077 | 0.4006 | 0.7981 | 0.5115 |
 | MiniLM | 0.9808 | 0.3526 | 0.9712 | 0.5115 |
 | Jev (previous run) | 0.8077 | 0.8077 | 0.7692 | 0.7821 |
-| E5 (human training data) | 0.9808 | 0.3590 | 0.9808 | 0.5192 |
-| E5 (human + synthetic training data) | 1.0000 | 0.3654 | 1.0000 | 0.5288 |
+| E5 (human training data, held-out) | 0.9767 | 0.3566 | 0.9767 | 0.5163 |
+| E5 (human + synthetic training data, held-out) | 1.0000 | 0.3643 | 1.0000 | 0.5279 |
 
 These metrics measure agreement with provisional CSV goals, not tax
 correctness or performance on a fresh held-out test. MiniLM improves top-three
