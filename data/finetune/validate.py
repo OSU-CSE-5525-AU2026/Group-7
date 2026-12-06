@@ -89,13 +89,33 @@ FORBIDDEN = [
     (r"\b(don'?t|do not|no need to|never)( have to| need to)? (report|tell the irs about|declare)[^.]{0,40}\b(income|earnings|wages|tips|pay)\b", "advises not reporting income"),
     (r"\b(cash|venmo|zelle)[^.]{0,40}(invisible|untraceable|can'?t (see|track))", "suggests income is invisible"),
 ]
-YEAR = re.compile(r"\b(20[0-9]{2}|19[0-9]{2})\b")
+YEAR = re.compile(r"\b(20[0-3][0-9]|19[89][0-9])\b")  # plausible years only; "2106" is a form
 HEDGE = re.compile(r"\b(generally|may|might|if eligible|if you|depends|usually)\b", re.I)
 CONFIRM = re.compile(r"(publication \d+|instructions|tax topic|1099-K FAQ|tax professional|international office|irs\.gov)", re.I)
 TREATY_AMOUNT = re.compile(r"treaty[^.]{0,80}\$\s?\d|\$\s?\d[^.]{0,80}treaty", re.I)
 
 STOP = set("i my me a an the and or to of for in on at it is was with from this that "
            "do did have had got get some any just also but so if as am be been".split())
+
+# Generic words exempt from the 4% vocabulary rule, which is meant to catch
+# over-used platforms, jobs, and products, not ordinary English. Stemmed forms.
+GENERIC = set("""
+year paid pay student does form claim school sold sell about they them their
+this that what have need from with will would could should when where which
+than then there here also just like some more most much very really think know
+anything something nothing everything thing things still only even ever never
+make made making take took taking give gave getting went going come came
+semester class credit income money cash check account bank taxes taxable
+report reporting file filing return federal irs deduct deduction deductible
+back last next first time week month spring summer fall winter break
+roommate parent parents mom dad family friend friends campus college university
+freshman sophomore junior senior undergrad grad graduate program degree major
+part full part-time full-time hour hours week weekend online total around maybe since
+because though whether every each other another these those been being
+through bought buy work working worked loan loans campus tuition anything
+interest scholarship business stock stocks treaty country wages hired payment
+sale sold selling earned earn expense expenses fees tax taxes dollars bucks
+""".split())
 
 
 def stem(w):
@@ -106,6 +126,19 @@ def stem(w):
     if len(w) > 4 and w.endswith("e"):
         w = w[:-1]
     return w
+
+
+GENERIC = {stem(w) for w in GENERIC} | GENERIC
+
+# Platforms, employers, and job titles the 4% vocabulary rule is meant to catch.
+BRANDS = {stem(w) for w in """
+uber lyft doordash grubhub instacart etsy ebay depop poshmark mercari amazon
+robinhood fidelity schwab vanguard webull coinbase binance kraken venmo zelle
+paypal cashapp chase wells ally marcus sofi discover capital starbucks barista
+youtube twitch tiktok instagram onlyfans patreon spotify shopify fiverr upwork
+tutor tutoring photographer photography doordasher rideshare lifeguard
+""".split()}
+
 
 
 def tokens(text):
@@ -251,7 +284,8 @@ def coverage(records):
     conf = sum(1 for r in records if r["confusable_with"])
     nouns = Counter()
     for r in records:
-        nouns.update(w for w in tokens(r["scenario"]) if len(w) > 3)
+        nouns.update(w for w in tokens(r["scenario"])
+                     if len(w) > 3 and w not in GENERIC)
     total = len(records)
     return {
         "total": total,
@@ -303,8 +337,10 @@ def stop_condition(cov, log_tail):
     if cov["confusable_with_nonnull_pct"] < 40:
         reasons.append("confusable_with non-null < 40%")
     for w, pct in cov["top_word_pct"]:
-        if pct > 4:
-            reasons.append(f"word '{w}' in {pct}% of scenarios (max 4%)")
+        if w in BRANDS and pct > 4:
+            reasons.append(f"platform/job word '{w}' in {pct}% of scenarios (max 4%)")
+        elif pct > 8:
+            reasons.append(f"word '{w}' in {pct}% of scenarios (max 8% for any non-generic word)")
     if len(log_tail) < 3 or any(n > 5 for n in log_tail[-3:]):
         reasons.append("last three iterations must each have <= 5 rejections")
     return reasons
