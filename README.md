@@ -100,13 +100,17 @@ separately in `jev/jev_questions.json`.
 ## Latest Results
 
 The local BM25/MiniLM comparison scored **52/60 cases; 8 remain unscored**.
-Jev's row is retained from the earlier live run; Jev was not called again.
+Jev's row is retained from the earlier live run; Jev was not called again. 
+For the E5 comparison, we split the 60 human-written scenarios into 10 for training and 50 for testing. Of these, 9 training cases and 43 test cases had labels that mapped to the 14-resource catalog. The table above includes all 52 scorable cases.
+Both E5 models were trained on the same 9 human cases. The augmented model also used the 1,984 synthetic training cases whose labels mapped to the catalog. Both models used a separate set of 219 synthetic validation cases to select the best epoch. On the 43 held-out cases we could score, adding synthetic training data increased the number of cases with a relevant IRS resource ranked first from 31 to 38. The number of cases with at least one relevant resource among the first three recommendations rose from 42 to 43.
 
 | Pipeline | Hit rate | Precision | Recall | F1 |
 | --- | ---: | ---: | ---: | ---: |
 | BM25 | 0.8077 | 0.4006 | 0.7981 | 0.5115 |
 | MiniLM | 0.9808 | 0.3526 | 0.9712 | 0.5115 |
 | Jev (previous run) | 0.8077 | 0.8077 | 0.7692 | 0.7821 |
+| E5 (human training data) | 0.9808 | 0.3590 | 0.9808 | 0.5192 |
+| E5 (human + synthetic training data) | 1.0000 | 0.3654 | 1.0000 | 0.5288 |
 
 These metrics measure agreement with provisional CSV goals, not tax
 correctness or performance on a fresh held-out test. MiniLM improves top-three
