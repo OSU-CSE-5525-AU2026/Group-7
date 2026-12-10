@@ -117,3 +117,27 @@ mapped resource, so its precision/F1 are not an equal-depth ranking comparison.
 
 - [BM25 prototype guide](docs/prototype-guide.md)
 - [Jev guide](docs/jev-guide.md)
+
+## LoRA fine-tuned Qwen3.5-27B (fourth system)
+
+`lora/` fine-tunes `mlx-community/Qwen3.5-27B-4bit` with QLoRA on Apple
+silicon using MLX-LM, trained on the synthetic data in `data/finetune/` and
+scored on the 50 held-out human scenarios.
+
+```bash
+uv venv --python 3.12 .venv-mlx && VIRTUAL_ENV=.venv-mlx uv pip install mlx-lm
+.venv-mlx/bin/python lora/prepare.py                       # build lora/data
+.venv-mlx/bin/python lora/benchmark.py --name exp1_base    # experiment 1
+nohup caffeinate -i lora/run_experiments.sh > lora/adapters/run.log 2>&1 &
+.venv-mlx/bin/python lora/compare.py                       # results table
+```
+
+- Every experiment uses the same system prompt, which lists the 18 labels, so
+  differences come from training. Thinking mode is off.
+- Experiments 2 to 4 are the checkpoints after epochs 1, 2, and 3 of one run
+  with a constant learning rate (`lora/config.yaml`).
+- `benchmark.py` reports label accuracy on all 50 cases, plus the same top-3
+  retrieval metrics BM25, MiniLM, and Jev use on the cases that map to a
+  catalog resource, so the four systems compare directly.
+- On a 64 GB M5 Pro, batch 4 runs out of memory; batch 1 with gradient
+  accumulation of 4 fits and takes about 9 hours per epoch.

@@ -6,3 +6,6 @@ runs/
 .env
 .env.*
 !.env.example
+.venv-mlx/
+lora/data/
+lora/adapters/
