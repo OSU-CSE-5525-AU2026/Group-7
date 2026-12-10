@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaxAid Dataset Review UI</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <h1>TaxAid <code>train.jsonl</code> Review</h1>
+      <span id="datasetPath" class="muted-pill">Loading...</span>
+    </div>
+
+    <div class="stats-bar" id="statsBar">
+      <div class="stat-chip"><span class="stat-label">Total</span><strong id="statTotal">0</strong></div>
+      <div class="stat-chip"><span class="stat-label">Reviewed</span><strong id="statReviewed">0</strong></div>
+      <div class="stat-chip stat-ok"><span class="stat-label">Approved (ok)</span><strong id="statOk">0</strong></div>
+      <div class="stat-chip stat-warn"><span class="stat-label">Issues</span><strong id="statIssues">0</strong></div>
+      <div class="stat-chip stat-flag"><span class="stat-label">Flagged</span><strong id="statFlagged">0 / 0</strong></div>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" id="coverageBtn" class="btn btn-secondary">Coverage</button>
+      <button type="button" id="reloadBtn" class="btn btn-secondary" title="Re-read train.jsonl from disk">Reload</button>
+      <div class="dropdown">
+        <button type="button" id="exportBtn" class="btn btn-secondary">Export CSV ▾</button>
+        <div id="exportMenu" class="dropdown-menu hidden">
+          <a href="/api/export.csv?scope=reviewed">Reviewed rows only</a>
+          <a href="/api/export.csv?scope=issues">Issues only (non-ok)</a>
+          <a href="/api/export.csv?scope=all">All records</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="filters-bar">
+    <input
+      type="search"
+      id="searchInput"
+      placeholder="Search scenario, explanation, ID, or notes (press /)"
+      aria-label="Search records"
+    />
+
+    <select id="statusFilter" aria-label="Review status filter">
+      <option value="all">Status: All</option>
+      <option value="unreviewed">Status: Unreviewed</option>
+      <option value="reviewed">Status: Reviewed</option>
+      <option value="ok">Status: Approved (ok)</option>
+      <option value="issues">Status: Issues only</option>
+    </select>
+
+    <select id="flagFilter" aria-label="Review flag filter">
+      <option value="all">Flag: All</option>
+      <option value="flagged">Flag: review_flag = true</option>
+      <option value="unflagged">Flag: unflagged</option>
+    </select>
+
+    <select id="labelFilter" aria-label="Label filter">
+      <option value="all">Label: All</option>
+    </select>
+
+    <select id="iterFilter" aria-label="Iteration filter">
+      <option value="all">Iter: All</option>
+    </select>
+
+    <select id="styleFilter" aria-label="Style filter">
+      <option value="all">Style: All</option>
+    </select>
+
+    <button type="button" id="resetFiltersBtn" class="btn btn-ghost">Reset</button>
+  </section>
+
+  <main class="workspace">
+    <aside class="queue-panel">
+      <div class="queue-header">
+        <span id="queueCount">0 matches</span>
+        <div class="queue-nav">
+          <button type="button" id="prevBtn" class="btn btn-small" title="Previous (k)">← Prev</button>
+          <button type="button" id="nextBtn" class="btn btn-small" title="Next (j)">Next →</button>
+        </div>
+      </div>
+      <ul id="queueList" class="queue-list" role="listbox" aria-label="Filtered records"></ul>
+    </aside>
+
+    <section class="detail-panel" id="detailPanel">
+      <div id="emptyState" class="empty-state hidden">
+        <h2>No matching records</h2>
+        <p>Try clearing a filter or reloading <code>train.jsonl</code>.</p>
+      </div>
+
+      <div id="recordView" class="record-view hidden">
+        <div class="record-meta-row">
+          <div class="record-identity">
+            <span id="recId" class="id-badge"></span>
+            <span id="recIter" class="meta-pill"></span>
+            <span id="recStyle" class="meta-pill"></span>
+            <span id="recConfidence" class="meta-pill"></span>
+            <span id="recPersona" class="meta-pill"></span>
+          </div>
+          <div id="recVerdictBadge" class="verdict-badge">Unreviewed</div>
+        </div>
+
+        <div id="flagCallout" class="flag-callout hidden">
+          <strong>Review Flagged</strong>
+          <span id="recFlagNote"></span>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Student Scenario</h2>
+            <span id="scenarioMeta" class="muted-text"></span>
+          </div>
+          <p id="recScenario" class="scenario-text"></p>
+        </div>
+
+        <div class="label-grid">
+          <div class="card">
+            <div class="card-header"><h2>Assigned Label</h2></div>
+            <div id="recLabel" class="primary-label"></div>
+          </div>
+          <div class="card">
+            <div class="card-header"><h2>Confusable With</h2></div>
+            <div id="recConfusable" class="secondary-label"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <h2>Explanation</h2>
+            <span id="explanationMeta" class="muted-text"></span>
+          </div>
+          <p id="recExplanation" class="explanation-text"></p>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <div class="card-header"><h2>Assumptions</h2></div>
+            <ul id="recAssumptions" class="bullet-list"></ul>
+          </div>
+          <div class="card">
+            <div class="card-header"><h2>Resources &amp; Sources</h2></div>
+            <div class="chips-group">
+              <div class="chips-label">Related Resources</div>
+              <div id="recResources" class="chips-row"></div>
+            </div>
+            <div class="chips-group">
+              <div class="chips-label">Sources</div>
+              <div id="recSources" class="chips-row"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-box card">
+          <div class="card-header">
+            <h2>Reviewer Decision</h2>
+            <label class="toggle-label">
+              <input type="checkbox" id="autoAdvanceToggle" checked />
+              Auto-advance after verdict
+            </label>
+          </div>
+
+          <div class="verdict-buttons">
+            <button type="button" class="verdict-btn btn-ok" data-verdict="ok">
+              ✓ Approve (good) <kbd>1</kbd>
+            </button>
+            <button type="button" class="verdict-btn btn-issue" data-verdict="wrong_label">
+              Wrong Label <kbd>2</kbd>
+            </button>
+            <button type="button" class="verdict-btn btn-issue" data-verdict="wrong_fact">
+              Wrong Fact <kbd>3</kbd>
+            </button>
+            <button type="button" class="verdict-btn btn-issue" data-verdict="overclaims">
+              Overclaims <kbd>4</kbd>
+            </button>
+            <button type="button" class="verdict-btn btn-issue" data-verdict="unclear">
+              Unclear <kbd>5</kbd>
+            </button>
+            <button type="button" id="clearVerdictBtn" class="btn btn-ghost">
+              Clear <kbd>0</kbd>
+            </button>
+          </div>
+
+          <div class="note-row">
+            <input
+              type="text"
+              id="reviewerNoteInput"
+              placeholder="Optional one-line reviewer note (required/helpful for issues; press n to focus)"
+            />
+            <button type="button" id="saveNoteBtn" class="btn btn-secondary">Save Note</button>
+          </div>
+
+          <div class="footer-hints">
+            <span>Shortcuts: <kbd>j</kbd>/<kbd>↓</kbd> next · <kbd>k</kbd>/<kbd>↑</kbd> prev · <kbd>a</kbd> or <kbd>1</kbd> approve · <kbd>2</kbd>-<kbd>5</kbd> flag issue · <kbd>n</kbd> note</span>
+            <span id="saveStatus" class="save-status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="coverageModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="coverageTitle">
+    <div class="modal-backdrop" id="coverageBackdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="coverageTitle">Dataset Coverage &amp; Review Progress</h2>
+        <button type="button" id="closeCoverageBtn" class="btn btn-ghost">✕</button>
+      </div>
+      <div id="coverageBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
