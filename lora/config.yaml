@@ -1,0 +1,30 @@
+# QLoRA on Qwen3.5-27B (4-bit) for TaxAid. One run, three epochs.
+# Batch 4 ran out of GPU memory on the first step, so this uses batch 1 with
+# gradient accumulation over 4 (same effective batch of 4 per update).
+# 2,826 examples / batch 1 = 2,826 iterations per epoch, so checkpoints at
+# iterations 2826, 5652, 8478 are epochs 1, 2, 3 for experiments 2-4.
+# The learning rate is constant so each checkpoint equals "N epochs of training"
+# rather than a point partway through a decay schedule.
+model: mlx-community/Qwen3.5-27B-4bit
+train: true
+data: lora/data
+adapter_path: lora/adapters
+fine_tune_type: lora
+mask_prompt: true          # loss only on the assistant answer, not the long system prompt
+num_layers: 16             # LoRA on the last 16 of 64 blocks
+lora_parameters:
+  rank: 8
+  scale: 20.0
+  dropout: 0.0
+batch_size: 1
+grad_accumulation_steps: 4
+iters: 8478
+learning_rate: 2.0e-5
+optimizer: adam
+max_seq_length: 1024
+grad_checkpoint: true
+steps_per_report: 50
+steps_per_eval: 2826
+val_batches: 100
+save_every: 2826
+seed: 7
