@@ -120,6 +120,8 @@ mapped resource, so its precision/F1 are not an equal-depth ranking comparison.
 
 ## LoRA fine-tuned Qwen3.5-27B (fourth system)
 
+Step-by-step reproduction, results, and the trained adapter: see `RUNME.md`.
+
 `lora/` fine-tunes `mlx-community/Qwen3.5-27B-4bit` with QLoRA on Apple
 silicon using MLX-LM, trained on the synthetic data in `data/finetune/` and
 scored on the 50 held-out human scenarios.
