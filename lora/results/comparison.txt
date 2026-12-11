@@ -1,0 +1,8 @@
+(MiniLM skipped: RuntimeError)
+system                 label acc (50)   n    hit   prec    rec     f1
+BM25 (top 3)                      n/a  43   0.77   0.40   0.76   0.50
+exp1_base                         64%  43   0.63   0.63   0.63   0.63
+exp2_epoch1                       80%  43   0.81   0.81   0.81   0.81
+exp3_epoch2                       82%  43   0.86   0.86   0.86   0.86
+exp4_epoch3                       82%  43   0.84   0.84   0.84   0.84
+Jev needs its API key; run `python -m jev evaluate` separately for its row.

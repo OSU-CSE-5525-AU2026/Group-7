@@ -1,0 +1,1098 @@
+{
+  "name": "exp3_epoch2",
+  "model": "mlx-community/Qwen3.5-27B-4bit",
+  "adapter": "lora/adapters/0005652_adapters.safetensors",
+  "cases": 50,
+  "label_accuracy": 0.82,
+  "parse_counts": {
+    "exact": 50
+  },
+  "retrieval_evaluated_cases": 43,
+  "retrieval_metrics": {
+    "hit_rate": 0.8604651162790697,
+    "precision": 0.8604651162790697,
+    "recall": 0.8604651162790697,
+    "f1": 0.8604651162790697
+  },
+  "seconds": 381.0,
+  "records": [
+    {
+      "row": 2,
+      "scenario": "I worked full-time over the summer before coming back to school.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nSummer wages from an employer are employee compensation, so the employer reports them on a Form W-2 and you report them on Form 1040. If any part of the summer work had been done as an independent contractor, that side would generally go on Schedule C instead. Publication 17 covers wages."
+    },
+    {
+      "row": 3,
+      "scenario": "I received money from my university that helped cover my tuition.",
+      "goal": "Form 1098-T",
+      "predicted": "Form 1098-T",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "1098-t"
+      ],
+      "ranking": [
+        {
+          "resource_id": "1098-t"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 1098-T\nRelated: 8863\nAssuming: The student is enrolled at an eligible educational institution.\n\nForm 1098-T is the information statement the university issues to enrolled students, and it reports the payments received for qualified tuition and related expenses along with any scholarships or grants the school administered. You use the amounts on it when figuring an education credit on Form 8863, if you are eligible. The Form 1098-T instructions describe the boxes, and Publication 970 explains the credit."
+    },
+    {
+      "row": 4,
+      "scenario": "I earned some extra money from savings I kept in the bank.",
+      "goal": "Form 1099-INT",
+      "predicted": "Form 1099-INT",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "1099-int"
+      ],
+      "ranking": [
+        {
+          "resource_id": "1099-int"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 1099-INT\nRelated: 1040, schedule-b\n\nInterest on a bank deposit is taxable interest income, and the bank generally reports it to you on Form 1099-INT since it paid you $10 or more. You enter the amount on the interest line of Form 1040; Schedule B is needed only if either your taxable interest or your ordinary dividends for the year exceeds $1,500. Publication 550 covers interest income."
+    },
+    {
+      "row": 5,
+      "scenario": "I sold some investments this year.",
+      "goal": "Form 8949 and Schedule D (Form 1040)",
+      "predicted": "Form 8949 and Schedule D (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "8949",
+        "schedule-d"
+      ],
+      "ranking": [
+        {
+          "resource_id": "8949"
+        },
+        {
+          "resource_id": "schedule-d"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 8949 and Schedule D (Form 1040)\nRelated: 8949, schedule-d, 1099-b\n\nEach sale is generally listed on Form 8949 and summarized on Schedule D, and the broker should send Form 1099-B. The Form 8949 instructions explain how to group sales, and Publication 550 covers the details."
+    },
+    {
+      "row": 6,
+      "scenario": "I make extra money delivering food on weekends.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-k, schedule-se\nAssuming: Deliveries are done regularly for profit and independently.\n\nDelivery income you earn on your own is generally self-employment income reported on Schedule C, and the platform may issue Form 1099-K or 1099-NEC. Schedule SE applies if your net earnings reach its threshold, and the income is reportable whether or not a form arrives. Publication 334 explains the reporting."
+    },
+    {
+      "row": 7,
+      "scenario": "I get paid to help other students with math.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-nec, schedule-se\nAssuming: The tutoring is done regularly for profit and independently.\n\nTutoring you do on your own is generally self-employment income reported on Schedule C, and the business share of your tutoring income is subject to Schedule SE. The school or tutoring company may issue Form 1099-NEC, but the income is reportable whether or not a form arrives. If tutoring were done as an employee of the school, the pay would be wages on Form W-2 instead. Publication 334 explains the reporting."
+    },
+    {
+      "row": 8,
+      "scenario": "I paid my university for classes this year.",
+      "goal": "Form 8863",
+      "predicted": "Form 8863",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "8863"
+      ],
+      "ranking": [
+        {
+          "resource_id": "8863"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 8863\nRelated: 1098-t\n\nPaying for classes is not itself a reportable event, but the university may issue Form 1098-T showing the payments it received for qualified tuition and related expenses, and those amounts may support an education credit on Form 8863 if you are eligible. Whether the credit applies depends on your enrollment, income, and dependent status. Publication 970 explains the credit requirements."
+    },
+    {
+      "row": 9,
+      "scenario": "I borrowed money to help pay for school and made payments on it this year.",
+      "goal": "Schedule 1 (Form 1040)",
+      "predicted": "No form required for loan proceeds",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [
+        "schedule-1"
+      ],
+      "ranking": [],
+      "metrics": {
+        "hit_rate": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "output": "Most relevant: No form required for loan proceeds\nRelated: 1098-e, schedule-1\nAssuming: The loan is the student's own obligation.\n\nReceiving loan money generally is not income, and paying it back is not a deduction, so neither creates a reporting event. If you later pay interest on a qualified student loan, that interest may be deductible as an adjustment on Schedule 1, and Publication 970 explains the rules."
+    },
+    {
+      "row": 10,
+      "scenario": "I sell things that I make in my dorm room.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-k, schedule-se\nAssuming: Items are sold regularly for profit, so the activity is a business.\n\nSelling things you make for profit is generally a business, so the sales go on Schedule C and clay, paint, and similar supplies may be deducted. Any payment app may issue Form 1099-K, but the income is reportable either way, and Schedule SE applies if your net earnings reach its threshold. If it is only an occasional hobby with no profit motive, the income is still reported, though as other income on Schedule 1. Publication 334 and the Form 1099-K FAQ are where to confirm."
+    },
+    {
+      "row": 11,
+      "scenario": "I got paid for participating in five visits of a research study at my university.",
+      "goal": "Schedule 1 (Form 1040)",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-1"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1040\nAssuming: Participating in research is not a trade or business for the student.\n\nCompensation for taking part in a research study is generally taxable other income reported on Schedule 1, which flows to Form 1040, and it is not self-employment unless study participation is a regular trade or business for you. The university may send an information statement depending on the amount, but the payment is reportable either way. Schedule C and Schedule SE usually do not apply. Publication 525 covers other income."
+    },
+    {
+      "row": 12,
+      "scenario": "I earned money driving people around in my free time.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: schedule-se, 1099-k\nAssuming: Driving is done regularly for profit and independently.\n\nDriving for pay on your own is generally self-employment, so the income goes on Schedule C and the app may issue Form 1099-K. Schedule SE applies if your net earnings reach its threshold, and any personal vehicle use may be deductible. Publication 334 and the Form 1099-K FAQ are where to confirm."
+    },
+    {
+      "row": 13,
+      "scenario": "I received a scholarship that also helped pay for housing and meals.",
+      "goal": "Schedule 1 (Form 1040)",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-1"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1098-t, 1040\nAssuming: The student is a degree candidate at an eligible institution.\n\nThe part of a scholarship used for tuition, required fees, and required course materials is tax-free, but the portion used for housing and meals is generally taxable, since only tuition and required fees are tax-free for a degree candidate. The taxable amount is reported on Schedule 1 on the line for scholarship and fellowship grants and flows to Form 1040. Your Form 1098-T shows the totals but does not do the split. Publication 970 explains how to figure the taxable portion."
+    },
+    {
+      "row": 14,
+      "scenario": "I worked a temporary shift at the coffee shop over spring break.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nA temporary shift as an employee is wages, so the shop reports them on a Form W-2 and you report them on Form 1040 if you are required to file. If the shop did not pay you enough for the year to issue a W-2, the pay is still generally taxable and reportable. Publication 17 covers wages and what to do if a W-2 never arrives."
+    },
+    {
+      "row": 15,
+      "scenario": "I earned money making videos and posting them online.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-nec, schedule-se\nAssuming: The video work is done regularly for profit and independently.\n\nVideo income you earn on your own is generally self-employment income reported on Schedule C, and the platform may issue Form 1099-NEC. Schedule SE applies if your net earnings reach its threshold, and the business share of your video software and hardware may be deducted. If a platform withholds tax from your pay, that withholding is credited on Form 1040. Publication 334 explains the reporting."
+    },
+    {
+      "row": 16,
+      "scenario": "I sold some of my old clothes online and received a summary from the app.",
+      "goal": "Form 8949 and Schedule D (Form 1040)",
+      "predicted": "No form required if sold at a loss",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [
+        "8949",
+        "schedule-d"
+      ],
+      "ranking": [],
+      "metrics": {
+        "hit_rate": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "output": "Most relevant: No form required if sold at a loss\nRelated: 8949, 1099-k\nAssuming: The clothes were personal-use property sold below cost.\n\nClothes you wore and sold for less than you paid are personal-use property sold at a loss, which is not deductible and generally creates no reporting event unless the app issues a Form 1099-K. If an item sells for more than it cost, that gain may be reportable on Form 8949 and Schedule D. Publication 17 covers sales of personal property."
+    },
+    {
+      "row": 17,
+      "scenario": "I did freelance photography for graduation and campus events.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-nec, schedule-se\nAssuming: The photography is done regularly for profit and independently.\n\nFreelance photography you do on your own is generally self-employment, so the income and your business expenses go on Schedule C, and Schedule SE applies if your net earnings reach its threshold. Any event organizer may issue Form 1099-NEC, but the income is reportable whether or not a form arrives. Publication 334 explains the reporting."
+    },
+    {
+      "row": 18,
+      "scenario": "I earned money working an on-campus job through work-study.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nWork-study earnings are employee wages, so the university reports them on a Form W-2 and you report them on Form 1040 if you are required to file. Whether you must file depends on your total income for the year and whether someone claims you as a dependent. Publication 17 has the filing requirement tables."
+    },
+    {
+      "row": 19,
+      "scenario": "I worked part-time as a TA and university generated this annual earnings statement.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nAn annual earnings statement from your employer for a job is a Form W-2, and you report the wages on Form 1040. Whether a teaching assistantship is treated as employment or as a scholarship depends on how the university reports it, so check the box on the form. Publication 17 covers wages and Publication 970 covers assistantships."
+    },
+    {
+      "row": 20,
+      "scenario": "I earned some interest from my bank account.",
+      "goal": "Form 1099-INT",
+      "predicted": "Form 1099-INT",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "1099-int"
+      ],
+      "ranking": [
+        {
+          "resource_id": "1099-int"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 1099-INT\nRelated: 1040\n\nInterest is taxable income, and the bank generally reports it to you on Form 1099-INT since it paid you $10 or more. You enter the amount on the interest line of Form 1040; if either your taxable interest or your ordinary dividends for the year exceeds $1,500, Schedule B is also required. Publication 550 covers interest income."
+    },
+    {
+      "row": 21,
+      "scenario": "I received a cash bonus from a retail bank for opening a new checking account.",
+      "goal": "Form 1099-INT",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [
+        "1099-int"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1099-int, 1040\n\nA cash bonus for opening a deposit account is generally taxable other income reported on Schedule 1 and carried to Form 1040, and it is not interest, so it usually does not belong on Form 1099-INT. The bank may send an information statement depending on the amount, but the bonus is reportable either way. Publication 525 covers other income."
+    },
+    {
+      "row": 22,
+      "scenario": "I bought a professional USB microphone out of pocket to conduct online office hours and help with my teaching assistant duties.",
+      "goal": "No federal employee expense deduction generally",
+      "predicted": "No form required solely for purchase",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [],
+      "ranking": [],
+      "metrics": null,
+      "output": "Most relevant: No form required solely for purchase\nRelated: 4562, schedule-c\nAssuming: The microphone is used for the student's own academic work, not a business.\n\nA purchase by itself is not a reportable event, so there is nothing to file for the microphone. If you later sell it for more than you paid, the gain may be reportable on Form 8949 and Schedule D; if it is used in a business you run, the cost may be expensed on Schedule C, which does not apply to a TA job. Publication 17 covers what counts as income."
+    },
+    {
+      "row": 23,
+      "scenario": "I bought required textbooks and course materials for my classes this semester.",
+      "goal": "Form 8863",
+      "predicted": "No form required solely for purchase",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [
+        "8863"
+      ],
+      "ranking": [],
+      "metrics": {
+        "hit_rate": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "output": "Most relevant: No form required solely for purchase\nRelated: 8863\nAssuming: The materials were required for the course.\n\nBuying required textbooks and course materials is not a reportable event, so there is no form for the purchase itself. If you later claim an education credit on Form 8863, the American Opportunity Credit counts required course materials as qualified expenses, while the Lifetime Learning Credit counts only tuition and fees, so check which credit applies to you. Publication 970 explains the materials rule for each credit."
+    },
+    {
+      "row": 24,
+      "scenario": "I'm a freelance photographer and bought a new lens for client shoots.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Form 4562 and Schedule C (Form 1040) if self-employed",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [],
+      "metrics": {
+        "hit_rate": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "output": "Most relevant: Form 4562 and Schedule C (Form 1040) if self-employed\nRelated: 4562, schedule-c, schedule-se\nAssuming: The photography work is independent and for profit.\n\nA lens used in your self-employed photography work is business equipment, so its cost is generally recovered through depreciation or an election to expense it in the year placed in service, both figured on Form 4562 and carried to Schedule C with your freelance income. If you also shoot for a studio that employs you, that part would be a W-2 job with no deduction for the lens. Publication 946 explains the recovery periods and the Form 4562 instructions explain the election."
+    },
+    {
+      "row": 25,
+      "scenario": "I deliver for DoorDash on weekends using my own car.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-k, 1099-nec, schedule-se\nAssuming: The student works for DoorDash as an independent contractor.\n\nDelivery driving as an independent contractor is generally self-employment, so the income goes on Schedule C and the app may issue Form 1099-NEC or 1099-K. Vehicle costs such as gas and maintenance may be deducted, and Schedule SE applies if your net earnings reach its threshold. Publication 334 explains the reporting."
+    },
+    {
+      "row": 26,
+      "scenario": "I sell handmade jewelry on Etsy and bought a soldering kit.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 4562, 1099-k, schedule-se\nAssuming: The jewelry is sold regularly for profit.\n\nSelling jewelry regularly for profit is generally a business, so the sales go on Schedule C and the soldering kit may be deducted as an expense or depreciated, with depreciation figured on Form 4562. Etsy may issue Form 1099-K, but the income is reportable whether or not a form arrives. If this is only an occasional hobby, the answer may differ, so Publication 334 is the place to confirm."
+    },
+    {
+      "row": 27,
+      "scenario": "I work part-time as a campus barista.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nA barista job at the university is employee work, so the university reports your wages and the tax it took out on a Form W-2, and you report them on Form 1040 if you are required to file. If you also did paid work on your own outside the university, that side would generally be self-employment income on Schedule C. Publication 17 covers wages."
+    },
+    {
+      "row": 28,
+      "scenario": "I'm a paid teaching assistant for an intro chem lab.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040, schedule-1\n\nA teaching assistant paid by the university is an employee, so the university reports your wages on a Form W-2 and you report them on Form 1040. If a portion of your pay was a fellowship with no service requirement, that part might be treated differently, but a TA paid for teaching is employee wages. Publication 17 covers wages."
+    },
+    {
+      "row": 29,
+      "scenario": "I got a scholarship that covers my tuition and my dorm room.",
+      "goal": "Schedule 1 (Form 1040)",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-1"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1098-t, 1040\nAssuming: The student is a degree candidate at an eligible institution.\n\nThe tuition portion is generally tax-free, but the dorm room portion is generally taxable, since only tuition, required fees, and required course materials are tax-free for a degree candidate. The taxable amount is reported on the scholarship and fellowship line of Schedule 1 and flows to Form 1040, and it is not reported on your W-2. Your Form 1098-T shows the totals but does not do the split. Publication 970 explains how to figure the taxable part."
+    },
+    {
+      "row": 30,
+      "scenario": "I made payments on my federal student loans this year.",
+      "goal": "Schedule 1 (Form 1040)",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-1"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1098-e, 1040\n\nRepaying the principal is not a reportable event, but interest you paid on a qualified student loan may be deductible as an adjustment on Schedule 1, which flows to Form 1040, if you meet the income and filing-status requirements. The deduction is capped each year and phases out at higher incomes. Your servicer issues Form 1098-E once the interest reaches $600, but the interest may be deductible even without the form. Publication 970 and Tax Topic 456 explain the rules."
+    },
+    {
+      "row": 31,
+      "scenario": "I bought and sold a few stocks on Robinhood this year.",
+      "goal": "Form 8949 and Schedule D (Form 1040)",
+      "predicted": "Form 8949 and Schedule D (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "8949",
+        "schedule-d"
+      ],
+      "ranking": [
+        {
+          "resource_id": "8949"
+        },
+        {
+          "resource_id": "schedule-d"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 8949 and Schedule D (Form 1040)\nRelated: 8949, schedule-d, 1099-b\n\nEach stock sale is generally listed on Form 8949 and summarized on Schedule D. Robinhood should send Form 1099-B, and the Form 8949 instructions explain how to use it when the broker reported everything correctly. Publication 550 covers the details."
+    },
+    {
+      "row": 32,
+      "scenario": "I am an undergraduate student taking out a private loan to pay for tuition, rent, and food",
+      "goal": "No form required for loan proceeds",
+      "predicted": "No form required for loan proceeds",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [],
+      "ranking": [],
+      "metrics": null,
+      "output": "Most relevant: No form required for loan proceeds\nRelated: 1098-e\n\nBorrowing money generally is not income, so the loan itself does not go on your return. If you later pay interest on it, that interest may be deductible on Schedule 1 under the rules in Publication 970, and the lender may send Form 1098-E."
+    },
+    {
+      "row": 33,
+      "scenario": "I was just awarded a $5000 per year scholarship from my university!",
+      "goal": "Form 1098-T",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [
+        "1098-t"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 0.0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1098-t, 1040\nAssuming: The student is a degree candidate at an eligible institution.\n\nThe part of a scholarship used for tuition, required fees, and required course materials is generally tax-free and does not go on your return, while any portion used for room, board, or other living costs is generally taxable and is reported on Schedule 1 as scholarship and fellowship income. The taxable amount is the part not spent on tuition and required fees. Publication 970 explains how to split a scholarship."
+    },
+    {
+      "row": 34,
+      "scenario": "I am a student employee, and I just got my W2 form for the year.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nA student employee is an employee, so the university reports your wages and the tax it withheld on a Form W-2, and those amounts go on Form 1040. If you also had other employers during the year, each one generally sends its own W-2. Publication 17 covers wages and how to combine multiple W-2s."
+    },
+    {
+      "row": 35,
+      "scenario": "I started my own photography business and had my first client.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-k, schedule-se\nAssuming: The business is owned by the student alone.\n\nA one-person business with no entity is a sole proprietorship, so the client payment is generally reported on Schedule C with your Form 1040, and Schedule SE may apply if your net earnings reach the self-employment tax threshold. If the client sends you a Form 1099-K or 1099-NEC, the amount still goes on Schedule C. Publication 334 explains the reporting."
+    },
+    {
+      "row": 36,
+      "scenario": "I did an internship this summer between classes as an operations intern.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nAn internship where you are paid for your work is employee wages, so the company reports your pay on a Form W-2 and you report it on Form 1040 if you are required to file. If the internship was unpaid, there is generally no federal reporting event. Publication 17 covers wages and the filing requirements."
+    },
+    {
+      "row": 37,
+      "scenario": "I'm a teaching assistant and got my pay for this cycle.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040, schedule-1\n\nPay for a teaching assistant position at your school is employee wages, so the university reports it on a Form W-2 and you report it on Form 1040. If a portion of your pay was a fellowship or scholarship instead of wages, that part is generally not on the W-2, so check how the university labeled the payment. Publication 17 covers wages and Publication 970 covers fellowships."
+    },
+    {
+      "row": 38,
+      "scenario": "I earned interest in my savings account",
+      "goal": "Form 1099-INT",
+      "predicted": "Form 1099-INT",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "1099-int"
+      ],
+      "ranking": [
+        {
+          "resource_id": "1099-int"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 1099-INT\nRelated: 1040\n\nThe bank generally sends Form 1099-INT since it paid you $10 or more, and you enter the amount on the interest line of Form 1040. If either your taxable interest or your ordinary dividends for the year exceeds $1,500, Schedule B is also required. Publication 550 covers interest income."
+    },
+    {
+      "row": 39,
+      "scenario": "I finished paying for school this year",
+      "goal": "Form 8863",
+      "predicted": "Form 8863",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "8863"
+      ],
+      "ranking": [
+        {
+          "resource_id": "8863"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 8863\nRelated: 1098-t\n\nFinishing school is not itself a reporting event, but the tuition you paid may count toward an education credit on Form 8863, with the American Opportunity Credit generally available only for the first four years of postsecondary education. Whether the Lifetime Learning Credit may apply instead depends on how many years of postsecondary education you have completed. Keep your Form 1098-T and payment records. Publication 970 explains the credit rules."
+    },
+    {
+      "row": 40,
+      "scenario": "I delivered food for a food delivery app in my free time",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-k, schedule-se\nAssuming: The app treats the driver as an independent contractor.\n\nDelivery work through an app is generally self-employment, so the income goes on Schedule C and the app may issue Form 1099-K or 1099-NEC. Schedule SE applies if your net earnings reach its threshold, and the business share of your driving may be deductible. Publication 334 explains the reporting."
+    },
+    {
+      "row": 41,
+      "scenario": "I took part in a medical study and got paid for it",
+      "goal": "Schedule 1 (Form 1040)",
+      "predicted": "Schedule 1 (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-1"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-1"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule 1 (Form 1040)\nRelated: schedule-1, 1040\nAssuming: Participating in trials is not a trade or business for the student.\n\nCompensation for taking part in a medical study is generally taxable other income reported on Schedule 1, which flows to Form 1040, and it is not self-employment unless study participation is a regular trade or business for you. The payer may send an information statement depending on the amount, but the income is reportable either way. Schedule 1 instructions cover other income and Publication 525 covers other income."
+    },
+    {
+      "row": 42,
+      "scenario": "I worked at a cafe on my college campus this semester.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nA campus job as an employee is wages, so the cafe reports your pay and the tax it took out on a Form W-2, and you report it on Form 1040 if you are required to file. Whether you must file depends on your total income for the year and whether someone claims you as a dependent. Publication 17 has the filing requirement tables."
+    },
+    {
+      "row": 43,
+      "scenario": "I bought a new house in Columbus, OH last month.",
+      "goal": "No form required solely for purchase",
+      "predicted": "No form required solely for purchase",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [],
+      "ranking": [],
+      "metrics": null,
+      "output": "Most relevant: No form required solely for purchase\nRelated: 1098, schedule-a\nAssuming: The house is the student's personal residence.\n\nBuying a home is not a reportable event, so nothing is filed for the purchase itself. The home loan is not income, and later your mortgage interest may be deductible on Schedule A only if you itemize, which depends on your total deductions. Publication 17 covers what counts as income."
+    },
+    {
+      "row": 44,
+      "scenario": "I'm the owner of a restaurant that made $___ last year.",
+      "goal": "Schedule C (Form 1040) if sole proprietor",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": null,
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: schedule-se, 4562\nAssuming: The restaurant is owned by one person and run for profit.\n\nA restaurant you own and run is a business, so the income and expenses go on Schedule C with your Form 1040, and Schedule SE may apply if your net earnings reach its threshold. Equipment you bought for the restaurant may be depreciated or expensed, which is figured on Form 4562. If the restaurant is a corporation or partnership, a different return applies. Publication 334 explains the reporting."
+    },
+    {
+      "row": 45,
+      "scenario": "I'm in charge of a roofing company and recently bought a new truck for my job.",
+      "goal": "Form 4562 and Schedule C (Form 1040) if self-employed",
+      "predicted": "Form 4562 and Schedule C (Form 1040) if self-employed",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [],
+      "ranking": [],
+      "metrics": null,
+      "output": "Most relevant: Form 4562 and Schedule C (Form 1040) if self-employed\nRelated: 4562, schedule-c, schedule-se\nAssuming: The roofing company is owned by the student as a sole proprietor.\n\nA truck used in your self-employed roofing business is equipment whose cost is generally recovered through depreciation or an election to expense it, both figured on Form 4562 and carried to Schedule C with your Form 1040. If you also sell old equipment, that sale is reported on Form 8949 and Schedule D. Publication 946 explains the depreciation and expensing choices."
+    },
+    {
+      "row": 46,
+      "scenario": "I sold my old car to a friend last month.",
+      "goal": "Form 8949 and Schedule D (Form 1040) if sold at a gain",
+      "predicted": "Form 8949 and Schedule D (Form 1040) if sold at a gain",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [],
+      "ranking": [],
+      "metrics": null,
+      "output": "Most relevant: Form 8949 and Schedule D (Form 1040) if sold at a gain\nRelated: 8949, schedule-d\nAssuming: The car was personal-use property. Whether it sold above cost is unknown.\n\nIf the car sold for more than you paid, the gain is generally reported on Form 8949 and Schedule D. If it sold for less, the loss on a personal-use car is not deductible and generally needs no reporting when no information statement was issued. Compare the price to your purchase records, and see Publication 550 for personal-use property sales."
+    },
+    {
+      "row": 47,
+      "scenario": "This semester, my college expenses included tuition, a dorm room, and a dining plan.",
+      "goal": "Form 8863 if eligible",
+      "predicted": "Form 8863",
+      "parse": "exact",
+      "correct": false,
+      "expected_resources": [],
+      "ranking": [
+        {
+          "resource_id": "8863"
+        }
+      ],
+      "metrics": null,
+      "output": "Most relevant: Form 8863\nRelated: 1098-t\n\nTuition is a qualified expense for an education credit on Form 8863, if you meet the enrollment and income requirements, and the school's Form 1098-T will show what it received. A dorm room and dining plan are not qualified expenses for the credit, since they are not required for enrollment. Publication 970 explains which expenses qualify."
+    },
+    {
+      "row": 48,
+      "scenario": "I make money creating music and posting it on YouTube and Spotify.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: 1099-misc, 1099-nec, schedule-se\nAssuming: The music work is done regularly for profit and independently.\n\nMusic you create and post online for profit is generally a business, so the income and expenses go on Schedule C, and the platforms may issue Form 1099-NEC or 1099-MISC. Schedule SE applies if your net earnings reach its threshold. If a label or company employs you, the pay might be wages on Form W-2 instead. Publication 334 explains the self-employment rules."
+    },
+    {
+      "row": 49,
+      "scenario": "I did a software engineering internship at a large company this summer.",
+      "goal": "Form W-2",
+      "predicted": "Form W-2",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "w2"
+      ],
+      "ranking": [
+        {
+          "resource_id": "w2"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form W-2\nRelated: w2, 1040\n\nAn internship at a company where you were paid as an employee is employee work, so the company reports your wages and withholding on a Form W-2 and you report them on Form 1040. If you also received a bonus for the internship, that is generally included in the W-2 total. Publication 17 covers wages."
+    },
+    {
+      "row": 50,
+      "scenario": "I sold $____ worth of stocks on the NYSE in the past month.",
+      "goal": "Form 8949 and Schedule D (Form 1040)",
+      "predicted": "Form 8949 and Schedule D (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "8949",
+        "schedule-d"
+      ],
+      "ranking": [
+        {
+          "resource_id": "8949"
+        },
+        {
+          "resource_id": "schedule-d"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Form 8949 and Schedule D (Form 1040)\nRelated: 8949, schedule-d, 1099-b\n\nThe sale is generally listed on Form 8949 and summarized on Schedule D, and the broker should send Form 1099-B. The Form 8949 instructions explain how the holding period and price affect where it is listed, and Publication 550 covers the details."
+    },
+    {
+      "row": 51,
+      "scenario": "I work as an Uber driver in my spare time.",
+      "goal": "Schedule C (Form 1040)",
+      "predicted": "Schedule C (Form 1040)",
+      "parse": "exact",
+      "correct": true,
+      "expected_resources": [
+        "schedule-c"
+      ],
+      "ranking": [
+        {
+          "resource_id": "schedule-c"
+        }
+      ],
+      "metrics": {
+        "hit_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "output": "Most relevant: Schedule C (Form 1040)\nRelated: schedule-se, 1099-k\nAssuming: The driving is done regularly for profit and independently.\n\nDriving for a rideshare company on your own is generally self-employment, so the income goes on Schedule C and the business share of your car costs, gas, and insurance may be deducted. The company may issue Form 1099-K or 1099-NEC, but the income is reportable either way. Schedule SE applies if your net earnings reach its threshold. Publication 334 and the Form 1099-K FAQ are where to confirm."
+    }
+  ]
+}
