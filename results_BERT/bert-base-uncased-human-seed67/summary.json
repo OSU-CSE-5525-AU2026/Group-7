@@ -1,0 +1,35 @@
+{
+  "model": "bert-base-uncased",
+  "seed": 67,
+  "data": "human",
+  "lr": 3e-05,
+  "batch_size": 16,
+  "epochs": 5,
+  "max_length": 128,
+  "train": 9,
+  "val": 219,
+  "validation_hit1": 0,
+  "selected_epoch": 1,
+  "threshold": 0.5089063137769699,
+  "test_cases": 43,
+  "results": {
+    "top3": {
+      "hit_rate": 0.06976744186046512,
+      "precision": 0.023255813953488372,
+      "recall": 0.06976744186046512,
+      "f1": 0.03488372093023256
+    },
+    "top1": {
+      "hit_rate": 0.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "threshold": {
+      "hit_rate": 0.06976744186046512,
+      "precision": 0.023255813953488372,
+      "recall": 0.06976744186046512,
+      "f1": 0.03488372093023256
+    }
+  }
+}

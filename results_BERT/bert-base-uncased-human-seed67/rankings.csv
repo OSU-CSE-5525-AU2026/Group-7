@@ -1,0 +1,44 @@
+﻿scenario,expected,top3,top1,threshold
+I worked full-time over the summer before coming back to school.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I received money from my university that helped cover my tuition.,1098-t,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I earned some extra money from savings I kept in the bank.,1099-int,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I sold some investments this year.,8949 | schedule-d,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I make extra money delivering food on weekends.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I get paid to help other students with math.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I paid my university for classes this year.,8863,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I borrowed money to help pay for school and made payments on it this year.,schedule-1,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I sell things that I make in my dorm room.,schedule-c,1099-b | 1098-e | schedule-se,1099-b,1099-b | 1098-e | schedule-se
+I got paid for participating in five visits of a research study at my university.,schedule-1,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I earned money driving people around in my free time.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I received a scholarship that also helped pay for housing and meals.,schedule-1,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I worked a temporary shift at the coffee shop over spring break.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I earned money making videos and posting them online.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I sold some of my old clothes online and received a summary from the app.,8949 | schedule-d,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I did freelance photography for graduation and campus events.,schedule-c,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I earned money working an on-campus job through work-study.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I worked part-time as a TA and university generated this annual earnings statement.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I earned some interest from my bank account.,1099-int,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I received a cash bonus from a retail bank for opening a new checking account.,1099-int,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I bought required textbooks and course materials for my classes this semester.,8863,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I'm a freelance photographer and bought a new lens for client shoots.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I deliver for DoorDash on weekends using my own car.,schedule-c,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I sell handmade jewelry on Etsy and bought a soldering kit.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I work part-time as a campus barista.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I'm a paid teaching assistant for an intro chem lab.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I got a scholarship that covers my tuition and my dorm room.,schedule-1,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I made payments on my federal student loans this year.,schedule-1,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I bought and sold a few stocks on Robinhood this year.,8949 | schedule-d,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I was just awarded a $5000 per year scholarship from my university!,1098-t,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+"I am a student employee, and I just got my W2 form for the year.",w2,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I started my own photography business and had my first client.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I did an internship this summer between classes as an operations intern.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I'm a teaching assistant and got my pay for this cycle.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I earned interest in my savings account,1099-int,1099-b | schedule-se | w2,1099-b,1099-b | schedule-se | w2
+I finished paying for school this year,8863,1099-b | schedule-se | 1099-int,1099-b,1099-b | schedule-se | 1099-int
+I delivered food for a food delivery app in my free time,schedule-c,1099-b | schedule-se | 8233,1099-b,1099-b | schedule-se | 8233
+I took part in a medical study and got paid for it,schedule-1,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I worked at a cafe on my college campus this semester.,w2,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I make money creating music and posting it on YouTube and Spotify.,schedule-c,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I did a software engineering internship at a large company this summer.,w2,1099-b | schedule-se | schedule-c,1099-b,1099-b | schedule-se | schedule-c
+I sold $____ worth of stocks on the NYSE in the past month.,8949 | schedule-d,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
+I work as an Uber driver in my spare time.,schedule-c,1099-b | schedule-se | 1098-e,1099-b,1099-b | schedule-se | 1098-e
